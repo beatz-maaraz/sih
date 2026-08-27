@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 // Struct definitions
 interface IncidentLog {
@@ -804,6 +805,7 @@ export default function App() {
           </div>
         </section>
       </main>
+      <SpeedInsights />
     </div>
   );
 }
